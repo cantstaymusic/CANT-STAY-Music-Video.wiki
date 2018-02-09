@@ -1,6 +1,6 @@
-<h1>Places to Download <a href="https://youtu.be/DMKuN2tCaIM"><b>red roses</b></a> Music Safely</h1>
+<h1>Places to Download  Music Safely</h1>
 
-<p>Though the primary music video ever broadcasted was 'Video Killed the Radio Star' performed by MTV in 1981, some take into account the music video to be much older than that yr. It seems that the film Alexander Nevsky, directed by Sergei Eisenstein in 1938 had some prolonged pictures of battles which had been choreographed by Sergei Prokofiev. These new scenes have been so progressive that they've these days been considered to be the first music video.</p>
+<p>Though the primary music video ever broadcasted was 'Video Killed the Radio Star' performed by MTV in 1981, some take into account the music video to be much older than that yr <a href="https://youtu.be/DMKuN2tCaIM"><b>red roses</b></a> It seems that the film Alexander Nevsky, directed by Sergei Eisenstein in 1938 had some prolonged pictures of battles which had been choreographed by Sergei Prokofiev. These new scenes have been so progressive that they've these days been considered to be the first music video.</p>
 
 <p>Apparently, the music video is even much older than these progressive scenes. The 1911 Alexander Scriabin's symphony - Prometheus: Poem of Fire was written for orchestra and 'light organ'. Oskar Fischinger's animated motion pictures were considered to be other ancestors of the music video as they were referred to as 'visible music' they usually have been geared up with orchestral scores.</p>
 
